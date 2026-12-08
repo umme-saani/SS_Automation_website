@@ -1,0 +1,206 @@
+
+
+// Products page start
+.products-page {
+    margin-bottom: 100px;
+  }
+  
+  .productsPage-menu {
+    width: 20%;
+  
+    @include breakpoint(ipad) {
+      margin-left: 30px;
+    }
+  
+    @include breakpoint(mobile) {
+      display: none;
+    }
+  }
+  
+  .productsPage-menu ul li {
+    padding: 4px 0 0 80px;
+    border-left: 2px solid #d5d1ea;
+    position: relative;
+    height: 128px;
+    font-size: 15px;
+    color: #2f1896;
+    font-weight: 600;
+  
+    @include breakpoint(ipad) {
+      height: 90px !important;
+      padding-left: 60px;
+    }
+  
+    &.oneline-word {
+      padding-top: 8px;
+    }
+  
+    &.activatedMenu {
+      color: #445aff;
+    }
+  
+  
+  }
+  
+  .productsPage-menu ul li:last-child {
+    padding-bottom: 17px;
+  
+    @include breakpoint(ipad) {
+      padding-bottom: 0;
+    }
+  
+    height: auto !important;
+  }
+  
+  .productsPage-menu ul li::before {
+    content: "";
+    background: url(../images/products-arrow.png) no-repeat #fff;
+    background-position: center;
+    width: 55px;
+    height: 55px;
+    position: absolute;
+    border: 1px solid #445aff;
+    border-radius: 50%;
+    left: -27.5px;
+    top: 0;
+    cursor: pointer;
+  
+    @include breakpoint(1366) {
+      width: 45px;
+      height: 45px;
+      left: -22.5px;
+    }
+  
+  }
+  
+  .productsPage-menu ul li.activatedMenu::before {
+    background: url(../images/products-arrow-activated.png) no-repeat #445aff;
+    background-position: center;
+  
+    @include breakpoint(1366) {
+      width: 45px;
+      height: 45px;
+      left: -22.5px;
+    }
+  }
+  
+  .products-page .flexbox {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+  
+    @include breakpoint(mobile) {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      scroll-snap-points-x: repeat(100vh);
+  
+  
+  
+    }
+  }
+  
+  .products-page .flexbox::-webkit-scrollbar {
+    width: 0;
+    /* Remove scrollbar space */
+    background: transparent;
+    /* Optional: just make scrollbar invisible */
+    display: none;
+  }
+  
+  .productPage-container {
+    display: flex;
+    width: 80%;
+    gap: 5%;
+  
+    @include breakpoint(mobile) {
+      width: 87% !important;
+      display: block !important;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+    }
+  
+    .productPage-img {
+      width: 70%;
+
+    }
+  
+    .productPage-content {
+      width: 30%;
+      padding: 50px 0 50px 0;
+      text-align: center;
+      @include breakpoint(mobile){
+        height: 300px;
+        padding-bottom: 0;
+      }
+  
+      h1 {
+        font-size:70px;
+        @include breakpoint(1440){
+          font-size:56px ;
+        }
+        @include breakpoint(1366){
+          font-size: 53.8px;
+        }
+        @include breakpoint(ipad){
+          font-size:36px ;
+        }
+        @include breakpoint(mobile){
+          font-size:26px ;
+        }
+        color: #445aff;
+        font-weight: 500;
+        line-height: 1.1;
+      }
+  
+      .para-small {
+        text-align: center;
+
+  
+        br {
+          display: none;
+        }
+      }
+      a{
+        z-index: 1 !important;
+      }
+    }
+  
+  
+  }
+  .w100-products{
+    @include breakpoint(mobile){
+      width: 100%;
+    }
+  }
+  
+  @media only screen and (max-width: 1366px) {
+    .para-small br {
+      display: none;
+    }
+  
+    .productsPage-menu ul li {
+      height: 110px;
+    }
+  
+  
+  }
+  
+  @media only screen and (max-width: 1365px) {
+    .productsPage-menu {
+      width: 30%;
+    }
+  
+    .productPage-container {
+      width: 70%;
+      display: block;
+  
+      .productPage-content,
+      .productPage-img {
+        width: 100%;
+      }
+  
+    }
+  }
+  
+  // Products page end

@@ -1,0 +1,277 @@
+
+footer{    padding: 40px 115px;
+    background: #1a047c; 
+  & a, p, h2, h3, h4{color: #fff;} 
+    & .copy-right {
+            text-align: center;
+            padding: 30px;
+            @include breakpoint(large) {
+               padding: 0;
+            }
+        & p { text-transform: uppercase;
+            font-size: 15px;
+            padding-top: 20px;
+            color: #a9a9a9;
+            @include breakpoint(mobile) {
+                font-size: 10px;
+             }
+        } 
+}
+@include breakpoint(large) {
+    padding: 40px 90px;
+ }
+@include breakpoint(normal) {
+    padding: 40px 80px;
+ }
+ @include breakpoint(ipad) {
+    padding: 40px 30px;
+ }
+ @include breakpoint(mobile) {
+    padding: 40px 20px;
+ }
+}
+.fooetr-main {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px  10px ;
+    padding-bottom: 0;
+    @include breakpoint(normal) {
+        padding: 50px 10px;
+        padding-bottom: 0px;
+    }
+    @include breakpoint(mobile) {
+        flex-wrap: wrap;
+        padding: 0px 10px;
+    }
+& .industres {
+    width: 25%;
+    @include breakpoint(mobile) {
+       width: 100%;
+       text-align: center;
+       //margin-bottom: 35px;
+    }
+    @include breakpoint(mobile-s) {
+        margin-bottom: 20px;
+     }
+    & a:hover {
+        color: #fff;
+    }
+    h3 {    text-transform:uppercase;
+            font-size: 24px;
+            font-weight: 600;
+          
+            @include breakpoint(large) {
+                font-size: 18px; 
+            }
+            @include breakpoint(mobile) {
+               text-align: center; 
+               font-size: 17px; 
+               margin-bottom: 10px;
+            }
+    }
+    & ul.phone {
+            padding-top: 45px;
+    
+    & li a {text-transform:uppercase;
+            font-size: 27px;
+            font-weight: 600;
+            @include breakpoint(large) {
+                font-size: 17px; 
+            }
+            @include breakpoint(ipad) {
+                font-size: 15px; 
+            }
+            &:hover {
+                color: #fff;
+            }
+        }
+        :last-child {
+            margin-top: 40px;
+            margin-bottom: 0;
+            @include breakpoint(large) {
+                margin-top: 15px;
+            }
+        }
+    }
+    & p {
+            font-size: 16px;
+            line-height: 1.5;
+            @include breakpoint(large) {
+                font-size: 14px;
+            }
+            @include breakpoint(ipad) {
+                font-size: 17px;
+            }
+        }
+    & ul.footer-menu {
+            padding-left: 30px;
+            margin-bottom: 25px;
+            margin-top: 15px;
+            @include breakpoint(mobile) {
+                padding-left: 0px;
+                margin-bottom: 0px;
+             }
+           & li{ 
+               position: relative;
+               line-height: 1.2;
+               margin-bottom: 0;
+
+           &::before {
+                    position: absolute;
+                    width: 5px;            
+                    height: 2px;
+                    content: "";
+                    left: -30px;
+                    background-color: #fff;
+                    top: 20px;
+                    @include breakpoint(mobile) {
+                       display: none;
+                    }
+                }
+    & a.hover-underline-animation {
+            text-transform:uppercase;
+            font-size: 18px;
+            color: rgb(255, 255, 255);
+            display: inline-block;
+            position: relative;
+            font-weight: 400;
+            @include breakpoint(large) {
+                font-size: 13px;
+            }
+            @include breakpoint(ipad) {
+                font-size: 12px;
+            }
+            @include breakpoint(mobile) {
+                font-size: 15px;
+            }
+                    }
+            }
+            }
+    & .socal {
+            display: flex;
+            align-items: flex-start;;
+            justify-content: space-between;
+            padding-top: 50px;
+            @include breakpoint(large) {
+                padding-top: 35px;
+            }
+            @include breakpoint(mobile) {
+               align-items: center;
+               
+            }
+
+     & ul.socil-mediya {width: 30%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-right: 30px;
+            @include breakpoint(mobile) {
+                width: 40%;
+             }
+     & li a i.fa {
+            color: #fff;
+            font-size: 40px;
+            @include breakpoint(normal) {
+                font-size: 25px;
+            }
+            @include breakpoint(mobile) {
+                font-size: 63px;
+             }
+             @include breakpoint(mobile-s) {
+                font-size: 50px;
+             }
+
+        }       
+        }
+    }
+
+    }
+}
+
+.footer-logo {
+  width: 65%;
+  @include breakpoint(large) {
+    width: 50%;
+    img {
+        width: 100px;
+    }
+    
+ }
+@include breakpoint(mobile) {
+    width: 30%;
+ }
+ & a {
+    @include breakpoint(mobile) {  font-size: 6px; }
+}
+}
+.header-link h4{
+    position: relative;
+    display: inline-block;
+}
+
+.header-link h4:after{
+    bottom: -2px !important;
+}
+
+ul.footer-menu li a.hover-underline-animation:after, .header-link h4:after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #ffffff;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+  }
+  ul.footer-menu li a.hover-underline-animation:hover:after,.header-link h4:hover:after  {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+  }
+  .fooetr-main .industres h4 { 
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    @include breakpoint(large) {
+        font-size: 17px;
+    }
+    @include breakpoint(ipad) {
+        font-size: 15px;
+    }
+    @include breakpoint(mobile) {
+        font-size:16px;
+    }
+    @include breakpoint(mobile-s) {
+        margin-bottom: 30px;
+    }
+}
+.fooetr-main .our-offer h4:nth-child(3), .fooetr-main .about h4:nth-child(3) {
+    margin-top: 40px;
+}
+.aboutForMobile {
+    @include breakpoint(mobile) {margin-top: 36px;}
+}
+.fooetr-main {
+    & ul {
+        &>li{
+            margin-bottom: 33px;
+            &>a{                    
+                text-transform: uppercase;
+                font-size: 22px;
+                font-weight: 600;
+                color: #fff;
+                @include breakpoint(large) {
+                    font-size: 16px;
+                }
+                @include breakpoint(ipad) {
+                    font-size: 15px;
+                }
+                @include breakpoint(mobile) {
+                    font-size: 17px;
+                }
+            }
+        }
+    }
+}

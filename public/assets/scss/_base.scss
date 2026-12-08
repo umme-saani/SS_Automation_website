@@ -1,0 +1,231 @@
+/** BASE css **/
+html{overflow-y: overlay;}
+body {
+	background: #fff;
+	color: #000;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 18px;
+	line-height: 1.5; 
+	@include breakpoint(large) {
+		font-size: 15px;
+	}
+	
+}
+
+body.loaded {
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+.container,.productDetails-wrapper > .wp-block-group__inner-container{
+	@include breakpoint(x-large) {
+		max-width: 1490px;
+        margin: 0 auto;
+	}
+	@include breakpoint(large) {
+		max-width: 1126px;
+        margin: 0 auto;
+	}
+	@include breakpoint(1366) {
+		max-width: 1060px;
+        margin: 0 auto;
+	}
+	@include breakpoint(normal) {
+		max-width: 900px;
+		margin: 0 auto;
+	}
+	@include breakpoint(ipad) {
+		max-width: 700px;
+		margin: 0 auto!important;
+	}
+	@include breakpoint(mobile) {
+		max-width: 100%;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+}
+
+
+
+.text-center {
+	text-align: center;
+}
+
+.text-right {
+	text-align: right;
+}
+
+.text-left {
+	text-align: left;
+}
+
+.preloader {
+	@include filter(blur,0px);
+	background: rgba(255, 255, 255, 0.95);
+	@include cover-all(fixed);
+	z-index: 9999;
+	@include transition;
+
+	& .ballLoader {
+		display: block;
+		@include absolutecenter;
+
+		& > div {
+			@include circle(1em);
+			margin-right: 0.1em; 
+		
+			display: inline-block;
+			@include animation(ballLoader, 1.4s, infinite, ease-in-out, both, 0s);
+
+			&.ball {
+				&:nth-of-type(1) {
+					-webkit-animation-delay: -0.32s;
+					animation-delay: -0.32s;
+				}
+				&:nth-of-type(2) {
+					-webkit-animation-delay: -0.16s;
+					animation-delay: -0.16s;
+				}
+			}
+		}
+	}
+}
+
+.loaded {
+	& .preloader {
+		opacity: 0;
+		visibility: hidden;
+		pointer-events: none;
+	}
+}
+
+
+@include keyframes( ballLoader )
+{
+	100%,
+	80%, 
+	from {
+        @include transform( scale(0) );
+    }
+
+  40% {
+        @include transform( scale(1) );
+    }
+}
+
+//Bootstrap column gutter width decreased for mobile view
+.row {
+	@include breakpoint(mobile) {
+		margin-left: -8px;
+		margin-right: -8px;
+	}
+	& *[class*="col-"] {
+		@include breakpoint(mobile) {
+			padding-left: 8px;
+			padding-right: 8px;
+		}
+	}
+}
+.owl-carousel .owl-nav.disabled {
+    display: flex!important;
+    justify-content: flex-end;
+    max-width: 1470px;
+    margin:55px auto 0;
+    @include breakpoint(large) { max-width: 1140px; margin:30px auto 0; }
+        
+}
+
+.owl-next,
+.owl-prev {
+    border-radius: 0 !important;
+    height: 56px;
+    opacity: 1 !important;
+    width: 56px;
+    font-size: 0;
+    margin-left: 10px;
+    position: relative;
+    transition: 0.5s all ease;
+	@include breakpoint(ipad) {  height: 40px;
+		width: 40px;
+	 }
+	 @include breakpoint(mobile) {  height: 50px;
+		width: 50px;
+	 }
+}
+
+.owl-next:hover,
+.owl-prev:hover,
+.owl-next:focus,
+.owl-prev:focus {
+    color: #1c2a33!important;
+}
+
+.owl-next::before {
+    color: #fff;
+    content: "\f105";
+    font-family: FontAwesome;
+    font-size: 33px;
+    left: 0px;
+    position: absolute;
+    right: 0;
+    top: -1px;
+    text-align: center;
+}
+
+.owl-prev::before {
+    color: #fff;
+    content: "\f104";
+    font-family: FontAwesome;
+    font-size: 33px;
+    left: -2px;
+    position: absolute;
+    right: 0;
+    top: -1px;
+    text-align: center;
+}
+
+
+
+.button-CTA,.darkButton-CTA{
+	display: inline-block !important;
+	font-size: 18px !important;
+	color: #fff !important;
+	font-weight: 600;
+	border-radius: 50px;
+	background: #3f58ff;
+	border: 2px solid #3f58ff;
+	padding: 12px 30px;
+	position: relative;
+	z-index: 9999;
+	text-transform: uppercase !important;
+	@include breakpoint(large){
+		font-size: 14px !important;
+	}
+	@include breakpoint(1366){
+		font-size:12px !important;
+	}
+	@include breakpoint(ipad){
+		font-size: 16px !important;
+	}
+	@include breakpoint(mobile){
+		font-size: 14px !important;
+		padding: 8px 20px;
+	}
+	&:hover{
+		color: #3f58ff !important;
+		background: #fff;
+		border: 2px solid #3f58ff;
+	}
+}
+
+
+.darkButton-CTA{
+background: #1a047c;
+}
+
+.TabPanelItem .darkButton-CTA{
+	@include breakpoint(ipad){
+		font-size: 12px !important;
+		margin-top: 5px !important;
+	}
+}

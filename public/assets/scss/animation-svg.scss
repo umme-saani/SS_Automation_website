@@ -1,0 +1,341 @@
+.products-page,main{
+    position: relative;
+}
+.topRight-svg {
+    position: absolute;
+    top: -41%;
+    right: 0;
+    transform: rotate(-52deg) scaleX(-1);
+    width: 40%;
+    @include breakpoint(1440) {
+       top:-22%
+      }
+  
+      @include breakpoint(1024) {
+        top:-32%
+      }
+
+      @include breakpoint(mobile) {
+        top:-17%
+      }
+}
+
+.bottomRight-svg {
+    position: absolute;
+    bottom: -46%;
+    right: 1%;
+    transform: rotate(200deg);
+    width: 48%;
+
+    @include breakpoint(1440) {
+        bottom: -36%;
+       }
+      @include breakpoint(1366) {
+        bottom: -41%;
+      }
+      @include breakpoint(1024) {
+        bottom: -34%;
+      }
+   
+      @include breakpoint(mobile) {
+        bottom: -31%;
+    
+        width: 52%;
+      }
+}
+
+
+.solutionSVG-01{
+    position: absolute;
+    top: 13%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+.solutionSVG-02{
+    position: absolute;
+    top: 30%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+
+.solutionSVG-03{
+    position: absolute;
+    top: 48%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+
+.solutionSVG-04 {
+    position: absolute;
+    top: 69%;
+    transform: rotate(4deg) scaleX(-1);
+    z-index: -1;
+}
+
+.solutionSVG-05 {
+
+    top: 93% !important;
+    bottom: auto !important;
+    z-index: -1;
+    @include breakpoint(ipad){
+        top: 96%;
+    }
+}
+
+
+.technologySVG-01{
+    position: absolute;
+    top: 12%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+
+.technologySVG-02{
+    position: absolute;
+    top: 23%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+.technologySVG-03{
+    position: absolute;
+    top: 33%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+
+.technologySVG-04{
+    position: absolute;
+    top: 44%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.technologySVG-05{
+    position: absolute;
+    top: 56%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.technologySVG-06{
+    position: absolute;
+    top: 77%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+.technologySVG-07{
+    position: absolute;
+    top: 90%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.geosvg{
+    position: absolute;
+    bottom: -49%;
+    left: -15%;
+    transform: rotate(357deg) scaleY(-1);
+    width: 48%;
+
+
+    @include breakpoint(1440) {
+        bottom: -36%;
+       }
+      @include breakpoint(1366) {
+        bottom: -41%;
+      }
+      @include breakpoint(1024) {
+        bottom: -34%;
+      }
+   
+      @include breakpoint(mobile) {
+        bottom: -31%;
+    
+        width: 52%;
+      } 
+}
+
+.solutions-fully-semi{
+    position: relative;
+    z-index: 1;
+}
+
+.fullyautomated-01{
+    position: absolute;
+    top: 6%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+.fullyautomated-02{
+    position: absolute;
+    top: 12%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.fullyautomated-03{
+    position: absolute;
+    top: 16%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.fullyautomated-04{
+    position: absolute;
+    top: 23%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+.fullyautomated-05{
+    position: absolute;
+    top: 35%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.fullyautomated-06{
+    position: absolute;
+    top: 45%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+.fullyautomated-07{
+    position: absolute;
+    top: 55%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+.fullyautomated-08{
+    position: absolute;
+    top: 62%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.fullyautomated-09{
+    position: absolute;
+    top: 68%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+.fullyautomated-10{
+    position: absolute;
+    top: 75%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+.fullyautomated-11{
+    position: absolute;
+    top: 85%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+
+.semiautomated-01{
+    position: absolute;
+    top: 17%;
+    transform: rotate(12deg) scaleX(-1);
+    z-index: -1;
+}
+
+.semiautomated-02{
+    position: absolute;
+    top: 32%;
+    transform: rotate(-14deg);
+    z-index: -1;
+}
+
+.semiautomated-03{
+    position: absolute;
+    top: 57%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+.semiautomated-04{
+    position: absolute;
+    top: 78%;
+    transform: rotate(-14deg);
+    z-index: 0;
+}
+
+
+.solutions,.manin-company,.msa {
+
+    background: url(../images/section-5-clientele-v1.svg);
+    background-repeat:no-repeat ;
+    background-size: contain;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+.technologies-animation {
+
+    background: url(../images/section-5-clientele-v1.svg) 0% 8%
+    ,url(../images/section-5-clientele-v1.svg) 0% 32%
+    ,url(../images/section-5-clientele-v1.svg) 0% 55%
+    ,url(../images/section-5-clientele-v1.svg) 0% 77%
+    ,url(../images/section-5-clientele-v1.svg) 0% 99%;
+    background-repeat:no-repeat ;
+    background-size: contain;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+
+.service-animation{
+    background: url(../images/section-5-clientele-v1.svg) 0% 9%
+    ,url(../images/section-5-clientele-v1.svg) 0% 42%
+    ,url(../images/section-5-clientele-v1.svg) 0% 72%;
+    background-repeat:no-repeat ;
+    background-size: contain;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+.the-process,.productDetails-wrapper{
+    background: url(../images/section2.svg);
+    background-repeat:no-repeat ;
+    background-size: contain;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+
+.fullySemi-content-wrap{
+    background: url(../images/section2.svg);
+    background-repeat:no-repeat ;
+
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+
+.fullySemi-content-wrap:nth-child(even),.careerFormSection {
+    background: url(../images/section2.svg) #f3f4ff;
+    background-repeat: no-repeat;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}
+
+.postGrid-section{
+    background: url(../images/section2.svg),url(../images/section2.svg) 0% 45%;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.caseStudies{
+    background: url(../images/section2.svg),url(../images/section2.svg) 0% 45%,
+    url(../images/section2.svg) 0% 90%;
+    background-repeat:no-repeat ;
+    background-size: contain;
+    @include breakpoint(mobile){
+        background-size: 100%;
+    }
+}

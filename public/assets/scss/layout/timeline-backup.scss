@@ -1,0 +1,115 @@
+.timeline {
+  position: relative;
+  margin: 50px auto;
+  box-sizing: border-box;
+}
+
+.timeline:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 100%;
+  background: #d5d1ea;
+}
+
+.timeline ul {
+  padding: 0;
+  margin: 0;
+}
+
+.timeline ul li {
+  list-style: none;
+  position: relative;
+  width: 50%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.timeline ul li:nth-child(odd) {
+  float: right;
+  text-align: left;
+  clear: both;
+}
+
+.timeline ul li:nth-child(even) {
+  float: left;
+  text-align: right;
+  clear: both;
+
+  .content {
+    flex-direction: row-reverse;
+  }
+}
+
+.timeline .content {
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.timeline ul li:nth-child(even):before,.timeline ul li:nth-child(odd):before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 50%;
+  margin-top: -18px;
+  background: #8997ff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px #445aff;
+}
+
+.timeline ul li:nth-child(odd):before {
+  left: -9px;
+}
+
+.timeline ul li:nth-child(even):before {
+  right: -11px;
+}
+
+
+@media(max-width:1000px) {
+  .timeline {
+    width: 100%;
+  }
+}
+
+@media(max-width:767px) {
+  .timeline {
+    width: 100%;
+    padding-bottom: 0;
+  }
+
+  .timeline:before {
+    left: 20px;
+    height: 100%;
+  }
+
+  .timeline ul li:nth-child(odd),
+  .timeline ul li:nth-child(even) {
+    width: 100%;
+    text-align: left;
+    padding-left: 50px;
+  }
+
+  .timeline ul li:nth-child(odd):before,
+  .timeline ul li:nth-child(even):before {
+
+    left: -5px;
+  }
+  .timeline ul li:nth-child(even) .content{
+    flex-direction: row;
+  }
+  .timeline .content{
+    gap: 20px;
+  }
+
+  .timeline ul li:nth-child(even):before,.timeline ul li:nth-child(odd):before {
+    width: 16px;
+    height: 16px;
+    box-shadow: 0 0 0 6px #445aff;
+  }
+
+}

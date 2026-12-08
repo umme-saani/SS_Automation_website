@@ -1,0 +1,194 @@
+.caseStudies .process-step {
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+
+    &:hover {
+        transform: scale(1.1);
+
+        @include breakpoint(ipad) {
+            transform: scale(1);
+        }
+    }
+
+    img {
+        @include breakpoint(1440) {
+            width: 120px;
+        }
+
+        @include breakpoint(1366) {
+            width: 100px;
+        }
+    }
+}
+
+.case-studiesPopup .product-textContent {
+    width: 100% !important;
+    padding: 0 20px !important;
+
+    @include breakpoint(1440) {
+        margin-left: 0 !important;
+    }
+
+    @include breakpoint(ipad){
+        padding: 0 !important;
+    }
+}
+
+.case-studiesPopup .boxSection:nth-child(1):before,
+.case-studiesPopup .boxSection:nth-child(2):before {
+    display: none !important;
+}
+
+.case-studies-wrapper {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100%;
+    overflow-x: hidden;
+  
+    @include breakpoint(ipad){
+        padding: 20px !important;
+        margin-bottom: 70px;
+        overflow-y: scroll;
+        height: calc(100% - 50px) !important;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+}
+
+.case-studiesPopup {
+    display: flex;
+    gap: 3%;
+
+    @include breakpoint(ipad) {
+        display: block;
+    }
+    .whiteBar{
+        display: block;
+    }
+}
+
+.case-studiesPopup .productDetails {
+    width: 62%;
+
+    @include breakpoint(ipad) {
+        width: 100%;
+    }
+
+    h2 {
+        color: #445aff !important;
+    }
+}
+
+.product-section {
+    width: 35%;
+
+    @include breakpoint(ipad) {
+        width: 100%;
+    }
+
+    .productNumber {
+        font-size: 60px;
+        color: #445aff;
+
+        @include breakpoint(1440) {
+            font-size: 45px;
+        }
+
+        @include breakpoint(1366) {
+            font-size: 42.7px;
+        }
+
+        @include breakpoint(1024) {
+            font-size: 30px;
+        }
+    }
+
+    h2 {
+        font-size: 40px;
+        color: #2f1896;
+        font-weight: 500;
+        margin-top: 2%;
+        margin-bottom: 8%;
+
+        @include breakpoint(1440) {
+            font-size: 30px;
+        }
+
+        @include breakpoint(1366) {
+            font-size: 28.46px;
+        }
+
+        @include breakpoint(1024) {
+            font-size: 22px;
+        }
+    }
+}
+
+.case-studiesPopup {
+    position: relative;
+
+    .productDetails {
+        @include breakpoint(mobile) {
+            margin-top: 0 !important;
+        }
+
+        .boxSection {
+            @include breakpoint(mobile) {
+                margin-top: 0 !important;
+            }
+        }
+    }
+}
+
+.case-studiesPopup .boxSection:nth-child(even) {
+    padding-left: 0 !important;
+}
+
+.case-studiesPopup .boxSection:nth-child(odd) {
+    padding-right: 0 !important;
+}
+
+.caseStudies-prev {
+    bottom: 3% !important;
+    left: 70% !important;
+
+    @include breakpoint(ipad) {
+        left: 20% !important;
+        width: 95px !important;
+    }
+}
+
+.caseStudies-next {
+    bottom: 3% !important;
+    right: 15% !important;
+
+    @include breakpoint(ipad) {
+        right: 20% !important;
+
+        width: 95px !important;
+    }
+}
+
+.whiteBar {
+    width: 95%;
+    height: 70px;
+    background: #fff;
+    position: fixed;
+    bottom: 0;
+    left: 6px;
+    @include breakpoint(ipad){
+        width: 97%;
+    }
+}
+
+.case-studiesPopup .productDetails .boxSection {
+    @include breakpoint(mobile) {
+        padding: 0 0 10% 0 !important;
+    }
+}
+
+.overFlow-added{
+    overflow: hidden;
+}

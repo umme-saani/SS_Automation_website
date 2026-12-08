@@ -1,0 +1,380 @@
+
+// Service page start
+.svg-circleNew p {
+    margin-top: calc(25px + (50 - 25) * ((100vw - 320px) / (1920 - 320)));
+    font-size:25px !important;
+    font-weight: 600;
+    @include breakpoint(1440) {
+      font-size:18.75px !important;
+    }
+    @include breakpoint(1366) {
+      font-size:17.79px !important;
+    }
+    @include breakpoint(1024) {
+      font-size:14px !important;
+    }
+
+    color: #2f1896;
+    font-weight: 500;
+    line-height: 1.2;
+  
+  }
+  
+  .timeline-number {
+    font-size: calc(30px + (90 - 30) * ((100vw - 320px) / (1920 - 320)));
+    color: #445aff;
+  }
+  
+  .timeline-text {
+    font-size: calc(18px + (30 - 18) * ((100vw - 320px) / (1920 - 320)));
+    color: #2f1896;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  
+  .services-bg-01 {
+    background: url("../images/services/automation-bg.png") no-repeat;
+  }
+  
+  .services-bg-02 {
+    background: url("../images/services/manufacturer-bg.png") no-repeat;
+  }
+  
+  .services-bg-03 {
+    background: url("../images/services/software-bg.png") no-repeat;
+  }
+  
+  .services-bg-04 {
+    background: url("../images/services/vision-bg.png") no-repeat;
+  
+  }
+  
+  .infoHeading-inner {
+    padding: calc(20px + (100 - 20) * ((100vw - 320px) / (1920 - 320)));
+    color: #fff;
+    text-align: center;
+    background-size: cover;
+    margin-top: calc(40px + (80 - 40) * ((100vw - 320px) / (1920 - 320)));
+    @include breakpoint(mobile){
+      margin-top: 65px !important;
+    }
+  
+    h2 {
+      font-size: 55px;
+      @include breakpoint(1440) {
+        font-size:41.25px;
+      }
+      @include breakpoint(1366) {
+        font-size:38.27px;
+      }
+      @include breakpoint(1024) {
+        font-size:29.34px;
+      }
+      @include breakpoint(ipad) {
+        font-size:25px;
+      }
+      @include breakpoint(mobile) {
+        font-size:20px;
+      }
+    }
+  
+    img {
+      @include breakpoint(ipad) {
+        width: 70px;
+      }
+  
+      @include breakpoint(mobile) {
+        width: 55px;
+      }
+    }
+  
+    @include breakpoint(ipad) {
+      background-size: cover !important;
+    }
+  }
+  
+  .technologies-wrapper .infoHeading-inner:first-child {
+    margin-top: 0 !important;
+  }
+  
+  .blueBox-wrapper,
+  .blueBox-wrapper>.wp-block-group__inner-container .wp-block-columns {
+    padding: calc(20px + (50 - 20) * ((100vw - 768px) / (1920 - 768)));
+    display: flex;
+    gap:74px;
+    @include breakpoint(1440) {
+      gap:55px;
+    }
+    @include breakpoint(1366) {
+    gap:51px;
+    }
+    @include breakpoint(1024) {
+      gap: 40px
+    }
+
+    ;
+    justify-content: center;
+  
+    @include breakpoint(ipad) {
+      display: block;
+      padding: 0;
+    }
+  }
+  
+  .wp-block-group.blueBox-wrapper {
+    padding: 0;
+  }
+  
+  .blueBox-wrapper .bluebox {
+    background: #445aff;
+    padding: 40px;
+    width:33.3333%;
+  
+    @include breakpoint(ipad) {
+      width: 100%;
+    }
+  
+    img {
+  
+      margin-bottom: calc(20px + (45 - 20) * ((100vw - 320px) / (1920 - 320)));
+
+  @include breakpoint(1366) {
+        width: 55px;
+      }
+      @include breakpoint(ipad) {
+        width: 60px;
+      }
+  
+      @include breakpoint(mobile) {
+        width: 45px;
+      }
+    }
+  
+    h4 {
+      font-size: 35px;
+      @include breakpoint(1440) {
+        font-size:26.25px;
+      }
+      @include breakpoint(1366) {
+        font-size:24.9px;
+        margin-top: -25px;
+      }
+      @include breakpoint(1024) {
+        font-size:18.67px;
+        margin-top:auto;
+      }
+      @include breakpoint(ipad) {
+        font-size:20px;
+      }
+      @include breakpoint(mobile) {
+        font-size:18px;
+      }
+      color: #fff;
+      margin-bottom: 10px;
+      
+    }
+  
+    @include breakpoint(ipad) {
+      padding: 20px;
+      margin: 10px 0;
+    }
+  }
+  
+  .technologies-wrapper .blueBox-wrapper>.bluebox img {
+    margin-bottom: 20px;
+  }
+  
+  .topHeading .title br {
+    @include breakpoint(ipad) {
+      display: none;
+    }
+  }
+  
+  .blueBox-wrapper p,
+  .blueBox-wrapper .bluebox>ul li {
+  
+    color: #fff;
+    padding: 0;
+
+  }
+  
+  .service-cicles {
+    margin: 70px 0;
+  
+    @include breakpoint(ipad) {
+      margin: 50px;
+    }
+  
+    @include breakpoint(mobile) {
+      margin: 50px 0;
+    }
+  }
+  
+  .service-cicles.sol-circle-wrapper li {
+    font-size: calc(12px + (14 - 12) * ((100vw - 320px) / (1920 - 320)));
+  }
+  
+  // Service page end
+  
+  // Technologies page start
+  .tech-bg-01 {
+    background: url("../images/technologies/tech-bg-01.png") no-repeat;
+  }
+  
+  .tech-bg-02 {
+    background: url("../images/technologies/tech-bg-02.png") no-repeat;
+  }
+  
+  .tech-bg-03 {
+    background: url("../images/technologies/tech-bg-03.png") no-repeat;
+  }
+  
+  .tech-bg-04 {
+    background: url("../images/technologies/tech-bg-04.png") no-repeat;
+  
+  }
+  
+  .tech-bg-05 {
+    background: url("../images/technologies/tech-bg-05.png") no-repeat;
+  
+  }
+  
+  .blueBox-wrapper .bluebox>ul li {
+    padding-left: 25px;
+    position: relative;
+  }
+  
+  .blueBox-wrapper .bluebox>ul li::before {
+    content: ".";
+    position: absolute;
+    left: 0;
+    top: -28px;
+    font-size: 40px;
+  
+    @include breakpoint(mobile) {
+      top: -30px
+    }
+  }
+  
+  .techGrid .techGrid-list {
+    flex-wrap: wrap;
+  }
+  
+  .techGrid .techGrid-list .techList-content {
+    width: 50%;
+    margin-bottom: 70px;
+  
+    @include breakpoint(ipad) {
+      margin-bottom: 50px;
+      width: 100%;
+  
+    }
+  
+    @include breakpoint(mobile) {
+      margin-bottom: 20px;
+    }
+  
+    h3 {
+      color: #1a047c
+    }
+  }
+  
+  .techGrid,
+  .techGrid-list {
+    padding-top: 0;
+  }
+  
+  .techGrid .techGrid-list .techList-content:nth-child(odd) {
+    padding-right: 70px;
+  
+    @include breakpoint(ipad) {
+      padding-right: 0;
+    }
+  
+  }
+  
+  .techGrid .techGrid-list .techList-content:nth-child(even) {
+    padding-left: 70px;
+  
+    @include breakpoint(ipad) {
+      padding-left: 0;
+    }
+  
+  }
+  
+  .techGrid .techGrid-list .techList-content img {
+    width: 100%;
+  }
+  
+  .techGrid .techGrid-list .techList-content:last-child {
+    @include breakpoint(ipad) {
+      padding-left: 0;
+    }
+  }
+  
+  .techGrid .techGrid-list .techList-content .bio p {
+    @include breakpoint(ipad) {
+      font-size: 15px;
+    }
+  }
+  
+  
+  // new post grid 
+  .postGrid,
+  .postGrid>.wp-block-group__inner-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10%;
+    justify-content: center;
+  
+    @include breakpoint(ipad) {
+      display: block;
+    }
+  
+    .postList-content {
+      width: 45%;
+      margin-bottom: 70px;
+  
+      @include breakpoint(ipad) {
+        margin-bottom: 65px;
+      }
+  
+      @include breakpoint(mobile) {
+        margin-bottom: 65px;
+      }
+  
+      img {
+        @include breakpoint(ipad) {
+          width: 100%;
+        }
+      }
+  
+      @include breakpoint(ipad) {
+        width: 100%;
+      }
+  
+      h3 {
+        color: #1a047c;
+        font-size: calc(18px + (35 - 18) * ((100vw - 320px) / (1920 - 320)));
+        margin: 20px 0;
+      }
+  
+      p {
+        font-size:1.14em;
+        @include breakpoint(mobile){
+          font-size: 1em;
+        }
+        color: #000000;
+      }
+    }
+  }
+  
+  .postGrid .postList-content:last-child,
+  .postGrid>.wp-block-group__inner-container .postList-content:last-child{
+    margin-bottom: 100px;
+    @include breakpoint(1366){
+      margin-bottom: 70px;
+    }
+  }
+  
+  // Technologies page end 

@@ -1,0 +1,102 @@
+.ctaWrapper{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.careerFormSection{
+    background-color: #fff !important;
+    text-align: center;
+    .git-form{
+        margin:0 auto;
+        input,textarea{
+            background-color: #fff !important;
+        }
+    }
+
+    h1{
+        font-size: 80px;
+        font-weight: 200;
+        color: #2f1896;
+        @include breakpoint(large){
+            font-size: 60px;
+          }
+          @include breakpoint(1366){
+            font-size: 57px;
+        }
+          @include breakpoint(1024){
+        
+            font-size: 43px;
+          }
+          @include breakpoint(ipad){
+            font-size: 36px;
+          }
+          @include breakpoint(mobile){
+            font-size: 28px;
+        }
+    }
+    .careerWrapper{
+        max-width: 67%;
+        margin:  0 auto;
+  
+        @include breakpoint(mobile) {
+            max-width: 100%;
+          }
+        .git-form{
+            margin-top: 30px;
+            width: 100%;
+            max-width: 100%;
+            textarea{
+                margin-top: 35px;
+                border-color: #2f1896 !important;
+                @include breakpoint(mobile) {
+                  margin-top: 20px;
+                }
+            }
+            input{
+                border-color: #2f1896;
+            }
+        }
+    }
+}
+
+button.button-CTA{
+    font-weight:inherit !important;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.jobsBoard{
+    background:#f3f4ff ;
+    padding-bottom: 100px;
+    @include breakpoint(ipad) {
+        padding-bottom: 70px;
+      }
+    
+      @include breakpoint(mobile) {
+        padding-bottom:  50px;
+      }
+      .sol-circle-wrapper{
+        justify-content: space-evenly;
+      }
+      .ctaWrapper{
+        margin-top: 30px;
+      }
+
+      .circle-content{
+        @include breakpoint(mobile) {
+            margin: 0 auto;
+          }
+      }
+}
+
+.job-details{
+  margin-top: 20px;
+  p{
+    font-weight: 500;
+    
+  }
+  .para-small{
+    font-weight: 400 !important;
+    margin-top: 10px !important;
+  }
+}

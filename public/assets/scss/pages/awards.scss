@@ -1,0 +1,200 @@
+
+/**********************Awards-page-designe-start******************/
+
+.para-small,
+.para-small-cms p {
+  font-size: 20px;
+  margin: 40px 0 0;
+  text-align: left;
+  color: #000;
+  font-weight: 400;
+  @include breakpoint(large) {
+    font-size: 14.23px;
+
+  }
+  @include breakpoint(1366) {
+    font-size: 14.23px;
+
+  }
+  @include breakpoint(ipad) {
+    font-size: 15px;
+    margin: 20px 0;
+  }
+
+  br {
+    @include breakpoint(ipad) {
+      display: none;
+    }
+  }
+}
+p,.blueBox-wrapper .bluebox>ul li{
+  font-size:20px !important;
+  @include breakpoint(large) {
+    font-size: 15px !important;
+
+  }
+  @include breakpoint(1366) {
+    font-size: 14.23px !important;
+
+  }
+  @include breakpoint(ipad) {
+    font-size: 15px !important;
+  
+  }
+}
+
+.t-aling-center {
+  text-align: center;
+}
+
+.awards-wrapper,
+.the-process,
+.solutions {
+  position: relative;
+}
+
+.awards-wrapper .flex-box {
+  display: flex;
+  justify-content: space-between;
+  flex-basis: auto;
+  margin-bottom: 120px;
+
+  @include breakpoint(ipad) {
+    flex-direction: column-reverse !important;
+    margin: 65px 0;
+  }
+}
+
+.awards-wrapper .flex-box:first-child{
+  @include breakpoint(ipad){
+    margin-top: 0;
+  }
+}
+
+@media only screen and (min-width: 1367px) {
+  .awards-wrapper .flex-box {
+    margin-bottom: 180px;
+  }
+}
+
+.awards-wrapper .flex-box:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.awards-wrapper .flex-box:nth-child(even) .award-content {
+  text-align: left;
+
+  @include breakpoint(normal) {
+    padding: 0 0 0 40px;
+  }
+}
+.awards-wrapper .flex-box:last-child{
+  margin-bottom: 100px;
+  @include breakpoint(large) {
+    margin-bottom: 70px ;
+  }
+}
+.awards-wrapper .award-content,
+.awards-wrapper .award-img {
+  width: 50%;
+
+  @include breakpoint (ipad) {
+    width: 100%;
+  }
+}
+
+.award-content {
+  padding: 0 70px 70px 70px;
+
+  @include breakpoint(normal) {
+    padding: 0 40px 0 0;
+  }
+
+  text-align: right;
+
+  @include breakpoint(ipad) {
+    padding: 0 !important;
+    text-align: left;
+
+  }
+}
+
+.award-content h2 {
+  line-height: 41px;
+  font-size: 70px;
+  font-weight: 500;
+  margin-bottom: 90px;
+  @include breakpoint(1440) {
+    font-size:52.5px;
+  }
+  @include breakpoint(1366) {
+    font-size:49.81px;
+  }
+  @include breakpoint(1024) {
+    font-size:37.35px;
+  }
+  @include breakpoint(ipad) {
+    font-size:30px;
+  }
+  @include breakpoint(mobile) {
+    font-size:35px;
+  }
+  @include breakpoint(normal) {
+    margin-bottom: 36px;
+  }
+
+  @include breakpoint(ipad) {
+    margin-bottom: 40px;
+    font-size: 42px;
+  }
+
+  @include breakpoint(mobile) {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+
+}
+
+.award-content h3 {
+font-size: 40px;
+@include breakpoint(large) {
+  font-size: 28.44px;
+}
+  @include breakpoint(mobile) {
+    font-size: 25px;
+    margin-bottom: 15px;
+  }
+
+  font-weight: normal;
+
+}
+
+.a-year {
+  color: #445aff;
+  background: #fff;
+  display: inline-block;
+}
+
+.a-title {
+  color: #2f1896;
+}
+
+.a-description {
+  font-size: 1.14em;
+  background: #fff;
+
+  @include breakpoint(mobile) {
+    font-size: 14px;
+  }
+}
+
+.award-img img {
+  display: block;
+
+  @include breakpoint(ipad) {
+    margin-bottom: 30px;
+  }
+
+}
+
+/**********************Awards-page-designe-end******************/

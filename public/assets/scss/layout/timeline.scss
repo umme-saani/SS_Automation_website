@@ -1,0 +1,564 @@
+
+/* TIMELINE
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.timeline {
+    white-space: nowrap;
+    overflow-x: hidden;
+margin-bottom: 100px;
+    text-align: center;
+    @include breakpoint(large){
+      margin-bottom: 70px;
+    }
+    @include breakpoint(ipad){
+      overflow-x: scroll;
+    }
+    @include breakpoint(mobile){
+      overflow: hidden;
+    }
+  }
+  
+  .timeline ol {
+    font-size: 0;
+    width: 100%;
+    padding: 500px 0;
+
+   @include breakpoint(x-large){
+     overflow:hidden;
+   }
+  }
+  
+  .timeline ol li {
+    position: relative;
+    display: inline-block;
+    list-style-type: none;
+    width: 90px;
+    height: 1px;
+    background: #2f1896;
+    @include breakpoint(large){
+      width: 70px;
+    }
+    @include breakpoint(1024){
+      width: 50px;
+    }
+  }
+  
+ 
+
+  .timeline ol li.longArrowUp:before {
+    content: '';
+    background: url(../images/longArrow.png) no-repeat;
+    height: 195px;
+    width: 20px;
+    position: absolute;
+    top: -195px;
+    left: 85px;
+    @include breakpoint(large){
+      left: 50px;
+    }
+    @include breakpoint(1366){
+      height:138px;
+      top:-138px;
+      left: 30px;
+    }
+    @include breakpoint(1366){
+      left: 40px;
+  
+    }
+}
+
+.timeline ol li.longArrowDown:before {
+  content: '';
+  background: url(../images/longArrowDown.png) no-repeat;
+  height: 201px;
+  width: 20px;
+  position: absolute;
+  bottom : -201px;
+  left: 75px;
+
+  @include breakpoint(large){
+    left: 50px;
+  }
+  @include breakpoint(1366){
+    height:138px;
+    bottom:-138px;
+    left: 30px;
+    background: url(../images/longArrowDown1024.png) no-repeat;
+  }
+  @include breakpoint(1366){
+
+    left: 40px;
+
+  }
+}
+
+.timeline ol li.shortArrowUp:before {
+  content: '';
+  background: url(../images/shortArrowUp.png) no-repeat;
+  height: 50px;
+  width: 20px;
+  position: absolute;
+  top : -46px;
+  left: 85px;
+  @include breakpoint(large){
+    left: 50px;
+  }
+  @include breakpoint(1366){
+    left: 40px;
+  }
+  @include breakpoint(1024){
+    left: 30px;
+  }
+}
+.timeline ol li.shortArrowDown:before {
+  content: '';
+  background: url(../images/shortArrowDown.png) no-repeat;
+  height: 50px;
+  width: 20px;
+  position: absolute;
+  bottom : -50px;
+  left: 75px;
+  @include breakpoint(large){
+    left: 50px;
+  }
+  @include breakpoint(1366){
+    left: 40px;
+  }
+  @include breakpoint(1024){
+    left: 30px;
+  }
+}
+
+
+  
+  // .timeline ol li:not(:first-child) {
+  //   margin-left: 14px;
+  // }
+  
+  // .timeline ol li:not(:last-child)::after {
+  //   content: '';
+  //   position: absolute;
+  //   top: 50%;
+  //   left: calc(100% + 1px);
+  //   bottom: 0;
+  //   width: 12px;
+  //   height: 12px;
+  //   transform: translateY(-50%);
+  //   border-radius: 50%;
+  //   background: #F45B69;
+  // }
+  
+  .timeline ol li div {
+    position: absolute;
+    left: calc(100% + (-75px));
+    // width: 280px;
+    padding: 15px;
+   
+    white-space: normal;
+    color: #fff;
+
+    text-align: center;
+  }
+  
+  // .timeline ol li div::before {
+  //   content: '';
+  //   position: absolute;
+  //   top: 100%;
+  //   left: 0;
+  //   width: 0;
+  //   height: 0;
+  //   border-style: solid;
+  // }
+  
+  .timeline ol li:nth-child(odd) div {
+    top: -16px;
+    transform: translateY(-100%);
+  }
+
+  .timeline ol li:nth-child(odd) div.lightBlue {
+    top: -130px;
+    @include breakpoint(1366){
+      top: -105px;
+    }
+    @include breakpoint(1024){
+      top: -85px;
+    }
+  }
+  .timeline ol li:nth-child(odd) div.darkBlue {
+    top: -300px;
+    @include breakpoint(1366){
+      top: -200px;
+    }
+    @include breakpoint(1024){
+      top: -230px;
+    }
+  }
+  // .timeline ol li:nth-child(odd) div::before {
+  //   top: 100%;
+  //   border-width: 8px 8px 0 0;
+  //   border-color: white transparent transparent transparent;
+  // }
+  
+
+
+  .timeline ol li:nth-child(even) div.lightBlue {
+    top: calc(100% + 300px);
+    @include breakpoint(1366){
+      top: calc(100% + 200px);
+    }
+    @include breakpoint(1024){
+      top: calc(100% + 230px);
+    }
+  }
+  .timeline ol li:nth-child(even) div.darkBlue {
+    top: calc(100% + 130px);
+    @include breakpoint(1366){
+      top: calc(100% + 105px);
+    }
+    @include breakpoint(1024){
+      top: calc(100% + 85px);
+    }
+  }
+  // .timeline ol li:nth-child(even) div::before {
+  //   top: -8px;
+  //   border-width: 8px 0 0 8px;
+  //   border-color: transparent transparent transparent white;
+  // }
+  
+  .timeline time {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  
+  /* TIMELINE ARROWS
+  –––––––––––––––––––––––––––––––––––––––––––––––––– */
+  
+  .timeline .arrows {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .timeline .arrows .arrow__prev {
+    margin-right: 20px;
+  }
+  
+  .timeline .disabled {
+    opacity: .5;
+  }
+  
+  .timeline .arrows img {
+    width: 45px;
+    height: 45px;
+  }
+  
+  
+  /* GENERAL MEDIA QUERIES
+  –––––––––––––––––––––––––––––––––––––––––––––––––– */
+  @media screen and (max-width: 599px) {
+    .timeline ol,
+    .timeline ol li {
+      width: auto; 
+    }
+    
+    .timeline ol {
+      padding: 0;
+      transform: none !important;
+    }
+    
+    .timeline ol li {
+      display: block;
+      height: auto;
+      background: transparent;
+
+    }
+    
+    .timeline ol li:first-child {
+      margin-top: 25px;
+    }
+    
+    .timeline ol li:not(:first-child) {
+      margin-left: auto;
+    }
+    
+    .timeline ol li div {
+ 
+      margin: 0 auto 25px;
+    }
+    
+    .timeline ol li div {
+      position: static;
+    }
+    
+    .timeline ol li:nth-child(odd) div {
+      transform: none;
+    }
+    .timeline .small-Circle{
+      height: 200px !important;
+      width: 200px !important;
+      font-size: 16px !important;
+      margin-top: 70px;
+      &::before{
+        width: 215px !important;
+        height: 215px !important;
+      }
+      &::after{
+        width: 215px !important;
+        height: 215px !important;
+      }
+    }
+    .timeline ol li:before{
+      display: none !important;
+    }
+    .timeline .darkBlue{
+      background: #445aff !important;
+    }
+    .timeline .small-Circle span{
+ 
+      top: -50px !important;
+      bottom: auto !important;
+      left: auto;
+      right: auto;
+      color: #2f1896 !important;
+      font-size: 22px !important;
+      z-index:8;
+      background: #fff;
+    }
+
+
+    // .timeline ol li:nth-child(odd) div::before,
+    // .timeline ol li:nth-child(even) div::before {
+    //   left: 50%;
+    //   top: 100%;
+    //   transform: translateX(-50%);
+    //   border: none;
+    //   border-left: 1px solid white;
+    //   height: 25px;
+    // }
+    
+    .timeline ol li:last-child,
+    .timeline ol li:nth-last-child(2) div::before,
+    .timeline ol li:not(:last-child)::after,
+    .timeline .arrows {
+      display: none;
+    }
+    .timeline .smallCircle-wrap{
+      position: relative;
+    }
+    .timeline .smallCircle-wrap:after{
+      content: '';
+      position: absolute;
+      height: 100px;
+      width: 1px;
+      background: #1a047c;
+      bottom: -100px;
+      left: calc(50% - 1px);
+      display: block !important;
+      z-index:0;
+    }
+    
+
+  }
+
+ .lightBlue{
+background: #445aff !important;
+span{
+  color: #445aff;
+}
+ }
+
+ .darkBlue{
+   background: #2f1896 !important;
+   span{
+     color: #2f1896;
+   }
+ }
+
+ .timeline .small-Circle{
+  box-shadow: 0 0 0 1px #2f1896 !important;
+
+  @include breakpoint(x-large){
+    width: 150px !important;
+    height: 150px!important;
+  }
+ }
+
+ .timeline .small-Circle span{
+   position: absolute;
+   bottom: -80px;
+   font-size: 40px;
+   font-weight: 700;
+   @include breakpoint(large){
+     font-size: 28px;
+   }
+   @include breakpoint(1366){
+
+    bottom: -60px;
+   }
+   @include breakpoint(1024){
+    font-size:18px;
+    bottom: -43px;
+   }
+ }
+
+ .timeline ol li:nth-child(even) div.darkBlue,.timeline ol li:nth-child(even) div.lightBlue {
+  span{
+    top: -80px !important;
+    @include breakpoint(1366){
+      top: -60px !important;
+     }
+    @include breakpoint(1024){
+      top: -43px !important;
+     }
+     @include breakpoint(mobile){
+       top: -50px !important;
+     }
+  }
+  
+}
+
+.milestones-prev {
+  /* top: auto !important; */
+  /* bottom: 9% !important; */
+  /* left: 44% !important; */
+  /* background: #445aff; */
+  color: #1a047c !important;
+  display: inline-block;
+  opacity: 1 !important;
+  visibility: visible !important;
+  height: 50px !important;
+  font-weight: 600;
+  position: relative;
+  margin-right: 30px;
+
+  &:before {
+    content: '';
+    background: url(../images/industry-prev.png);
+    position: absolute;
+    left: -50px;
+    top: 5px;
+    width: 41px;
+    height: 15px;
+}
+}
+
+.milestones-next {
+  /* top: auto !important; */
+  /* bottom: 9% !important; */
+  /* right: 44% !important; */
+  /* background: #445aff; */
+  color: #1a047c !important;
+  display: inline-block;
+  opacity: 1 !important;
+  visibility: visible !important;
+  height: 50px !important;
+  font-weight: 600;
+  position: relative;
+
+  &:before {
+    content: '';
+    background: url(../images/industry-next.png);
+    position: absolute;
+    right: -50px;
+    top: 5px;
+    width: 41px;
+    height: 15px;
+}
+}
+
+.milestones-wrapper{
+  width: auto !important;
+height:auto !important ;
+  max-width: 735px;
+  @include breakpoint(large){
+    max-width: 600px;
+    width: 100%;
+  }
+}
+
+.milestonesPopup{
+  display: block;
+  text-align: center;
+  padding: 0 80px 80px;
+  @include breakpoint(mobile){
+      padding: 0 20px 20px 20px;    
+  }
+}
+
+.milestonesPopup{
+  h2{
+    font-size: 150px;
+    color: #445aff;
+    font-weight: 700;
+    @include breakpoint(large){
+      font-size: 100px;
+    }
+    @include breakpoint(ipad){
+      font-size: 80px;
+    }
+    @include breakpoint(mobile){
+      font-size: 36px;
+   
+    }
+  }
+  h3{
+    line-height: 1;
+    color: #2f1896;
+    font-size: 50px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    @include breakpoint(large){
+      font-size: 35px;
+    }
+    @include breakpoint(ipad){
+      font-size: 30px;
+    }
+    @include breakpoint(mobile){
+      font-size: 18px;
+      line-height: 1.5;
+    
+      margin-top: 35px;
+    }
+  }
+  p{
+    font-size: 25px;
+    color: #2f1896;
+    font-weight: 500;
+    @include breakpoint(large){
+      font-size: 18px;
+    }
+    @include breakpoint(ipad){
+      font-size: 16px;
+    }
+    @include breakpoint(mobile){
+      font-size: 14px;
+    }
+  }
+}
+
+.hidden{
+  display: none !important;
+}
+
+.small-Circle.darkBlue,.small-Circle.lightBlue{
+@include breakpoint(1366){
+
+    width:112px;
+    height:112px;
+    font-size: 12.6px;
+  }
+
+  
+}
+.small-Circle.darkBlue:after,.small-Circle.lightBlue:after,.small-Circle.darkBlue:before,.small-Circle.lightBlue:before{
+  @include breakpoint(1366){
+  
+      width:122px;
+      height:122px;
+    }
+  
+    
+  }

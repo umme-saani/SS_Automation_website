@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="400"
+   height="200"
+   viewBox="0 0 105.83333 52.916668"
+   version="1.1"
+   id="svg1231"
+   inkscape:version="1.1 (c4e8f9e, 2021-05-24)"
+   sodipodi:docname="right-short-line-wa.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1233"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     showgrid="false"
+     units="px"
+     height="250px"
+   />
+  <g
+     id="layer3"
+     >
+    <path
+       style="fill:none;stroke:#445afc;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 106.32116,0.2399939 c -5.96484,4.0048469 -11.948365,7.981851 -17.950328,11.9308391 -4.390407,2.888666 -8.79618,5.765655 -13.405556,8.290278 -4.270644,2.339094 -8.706279,4.369937 -13.229167,6.173612 -4.268134,1.702082 -8.618821,3.203862 -13.052776,4.40972 -3.885717,1.056759 -7.833749,1.885643 -11.818057,2.469446 -3.915239,0.573683 -7.863769,0.910561 -11.818054,1.058334 -3.185563,0.119046 -6.402552,0.112944 -9.525,-0.529167 -0.894553,-0.183959 -1.778461,-0.419668 -2.645833,-0.705556"
+       id="path1281"
+       />
+    <circle
+       style="fill:#2f1896;stroke:#2f1896;stroke-width:0.363636"
+       id="path1480"
+       r="2">
+    <animateTransform begin="rsla.end;" id="pause" dur="4s" type="translate" attributeType="XML" attributeName="transform"/>
+    <animateMotion id="rsla" attributeType="XML" dur="4s" begin="0;reverse_rsla.end"
+      calcMode="spline"
+      keySplines="0.42,0,0.58,1"
+      fill="freeze"
+      path="m 106.32116,0.2399939 c -5.96484,4.0048469 -11.948365,7.981851 -17.950328,11.9308391 -4.390407,2.888666 -8.79618,5.765655 -13.405556,8.290278 -4.270644,2.339094 -8.706279,4.369937 -13.229167,6.173612 -4.268134,1.702082 -8.618821,3.203862 -13.052776,4.40972 -3.885717,1.056759 -7.833749,1.885643 -11.818057,2.469446 -3.915239,0.573683 -7.863769,0.910561 -11.818054,1.058334 -3.185563,0.119046 -6.402552,0.112944 -9.525,-0.529167 -0.894553,-0.183959 -1.778461,-0.419668 -2.645833,-0.705556"
+      keyPoints="0;1" keyTimes="0;1" />
+    <animateMotion id="reverse_rsla" attributeType="XML" dur="4s" begin="pause.end"
+      calcMode="spline"
+      keySplines="0.42,0,0.58,1"
+      fill="freeze"
+      path="m 106.32116,0.2399939 c -5.96484,4.0048469 -11.948365,7.981851 -17.950328,11.9308391 -4.390407,2.888666 -8.79618,5.765655 -13.405556,8.290278 -4.270644,2.339094 -8.706279,4.369937 -13.229167,6.173612 -4.268134,1.702082 -8.618821,3.203862 -13.052776,4.40972 -3.885717,1.056759 -7.833749,1.885643 -11.818057,2.469446 -3.915239,0.573683 -7.863769,0.910561 -11.818054,1.058334 -3.185563,0.119046 -6.402552,0.112944 -9.525,-0.529167 -0.894553,-0.183959 -1.778461,-0.419668 -2.645833,-0.705556"
+      keyPoints="1;0" keyTimes="0;1" />
+   </circle>
+  </g>
+</svg>

@@ -1,0 +1,249 @@
+/** RESET only css **/
+* {
+	margin: 0;
+	padding: 0;
+	&,
+	&:after,
+	&:before {
+		@include box-sizing;
+		font-kerning: none;
+	}
+}
+
+li{ list-style: none;}
+label {
+	font-weight: normal;
+}
+
+fieldset {
+	border: none;
+	margin: 0;
+	padding: 0;
+}
+
+input,
+select, 
+textarea {
+	@include appearance(none);
+	background-clip: border-box;
+	margin: 0;
+	outline: 0;
+	vertical-align: top;
+	width: 100%;
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+	width: auto;
+	height: auto;
+}
+
+input[type='checkbox'] {
+	appearance: checkbox;
+}
+
+input[type='radio'] {
+	appearance: radio;
+}
+
+select[multiple],
+select[size],
+textarea {
+	height: auto;
+}
+// remove dropdown for IE10
+
+select::-ms-expand {
+	display: none;
+}
+//remove IE11 select element selected option state
+
+select:focus::-ms-value {
+	background-color: transparent;
+	color: inherit;
+}
+//Allow only vertical resizing of textareas
+
+textarea {
+	resize: vertical;
+}
+//remove search controls
+
+input[type='search']::-webkit-search-decoration {
+	display: none;
+}
+
+/* For Firefox */
+input[type='number'] {
+    -moz-appearance:textfield;
+}
+/* Webkit browsers like Safari and Chrome */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+a {
+	text-decoration: none;
+	@include transition;
+	color: #1a047c; 
+	&:hover,
+	&:focus {
+		color: #1a047c;
+		text-decoration: none;
+	}
+}
+
+*:focus {
+	outline: none !important;
+}
+
+img {
+	max-width: $width-full;
+}
+
+b,
+strong {
+	font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+}
+
+em,
+i {
+	font-style:normal;
+}
+
+.clr {
+	border: 0;
+	clear: both;
+	height: 0;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+	font-weight: normal;
+	margin: 0;
+}
+
+h1,
+h2 {
+	font-size: em(50);
+	@include letter-spacing(5);
+}
+
+p,
+li {
+	font-size: em(25);
+	@include letter-spacing(5);
+}
+// h1:before { content: "H1"; display: inline-block; vertical-align: super;}
+// h2:before { content: "H2"; display: inline-block; vertical-align: super;}
+h3 {
+	font-size: em(30);
+	margin: 0 0 20px;
+}
+// h4:before { content: "H4"; display: inline-block; vertical-align: super;}
+
+.inline {
+	display: inline-block !important;
+}
+
+.block {
+	display: block !important;
+}
+
+.shown {
+	display: inline-block;
+
+	&.block {
+		display: block;
+	}
+}
+
+.hidden {
+	display: none;
+}
+
+button,
+input[type="submit"] {
+	&:active {
+		@include box-shadow( inset 0 0 15px rgba(0, 0, 0, 0.08));
+	}
+}
+
+// //Scrollbar styling for webkit
+// ::-webkit-scrollbar {
+// 	min-width: 2px;
+// 	width: 0.15%;
+// 	max-width: 3px;
+// 	height: 3px;
+// }
+
+// ::-webkit-scrollbar,
+// ::-webkit-scrollbar-track,
+// ::-webkit-scrollbar-track-piece {
+// 	background: #171719;
+// }
+
+// ::-webkit-scrollbar-button,
+// ::-webkit-scrollbar-thumb {
+// 	background: rgba(255,255,255,0.6);
+// }
+// SVG reset
+svg:not(:root) {
+	height: 100%;
+	width: 100%;
+}
+h3 {font-weight: 500;
+    font-size: 40px;
+	@include breakpoint(large) { 
+		font-size: 30px; 
+	}
+	@include breakpoint(mobile) { 
+		font-size: 25px; 
+	}
+}
+.title{ 
+		font-size: 50px;
+		line-height: 1.3;
+		max-width: 1100px;
+		margin: 0 auto;
+		text-align: center;
+		@include breakpoint(large) { 
+			font-size: 36px; 
+			max-width: 866px;
+		}
+		@include breakpoint(ipad) { 
+			font-size: 25px; 
+			max-width: 100%;
+		}
+		@include breakpoint(mobile) { 
+			font-size: 25px;
+		}
+
+  & span{
+	  color: $primery;
+  }
+}
+.onlymobileshow{
+	display: none;
+	@include breakpoint(mobile) { 
+		display: block;
+		margin-bottom: 40px;
+	}
+}
+.onlymobilehide{
+	display: block;
+    margin-bottom: 25px;
+	@include breakpoint(mobile) { 
+		display: none;
+	}
+}

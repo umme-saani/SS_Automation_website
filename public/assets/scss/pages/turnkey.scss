@@ -1,0 +1,183 @@
+
+/**********************Turnkey-page-designe-start******************/
+.tunrkey-wrapper h2 {
+    padding: 70px 0;
+  
+    @include breakpoint(ipad) {
+      padding: 40px 0;
+    }
+  }
+  
+  .solutions .s-types {
+    display: flex;
+    gap:5%;
+    flex-wrap: wrap;
+    justify-content: center;
+  
+    @include breakpoint(mobile) {
+      display: block;
+    }
+  
+    padding: 0 35px;
+  
+    @include breakpoint(ipad) {
+      padding: 0;
+    }
+  }
+  
+  .s-types .s-type-box {
+    width: 45%;
+
+    img{
+      display: block;
+    }
+  
+    @include breakpoint(mobile) {
+      width: 100%;
+      margin: 0 0 20px 0;
+    }
+  
+    text-align: center;
+    margin: 35px 0;
+    h3{
+      font-size: 37px;
+      color: #000000;
+      @include breakpoint(1440) {
+        font-size: 27.73px !important;
+      }
+      @include breakpoint(1366) {
+        font-size: 26.31px !important;
+      }
+      @include breakpoint(1024) {
+        font-size: 25px !important;
+      }
+    }
+  }
+  
+  .s-type-box img {
+    margin-bottom: 15px;
+  }
+  
+
+  
+  .s-type-box a {
+    font-weight: 600;
+    font-size: 20px;
+    @include breakpoint(1440px){
+      font-size: 15px;
+    }
+    
+  }
+
+  .process-steps-wrapper,
+  .process-steps-wrapper>.wp-block-group__inner-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    @include breakpoint(large){
+      gap:50px
+    }
+    @include breakpoint(1366px){
+      gap:60px
+    }
+    @include breakpoint(1024px){
+      gap:30px
+    }
+    @include breakpoint(ipad){
+      gap:60px
+    }
+  
+    @include breakpoint(mobile) {
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+  
+    margin-bottom: 50px;
+    @include breakpoint(large){
+      margin-bottom: 35px;
+    }
+  }
+  
+  .process-steps-wrapper .process-step {
+    width: 29%;
+    @include breakpoint(large){
+      width: 30%;
+    }
+    @include breakpoint(1366){
+      width: 29%;
+    }
+  
+    @include breakpoint(1366px) {
+     max-width: 315px;
+    }
+    @include breakpoint(ipad){
+      width: 44%;
+    }
+    @include breakpoint(mobile) {
+      width: 100%;
+    }
+  
+    box-shadow: 1px 2px 23px 5px rgba(239, 239, 239, 0.75);
+    padding: 60px 40px;
+    text-align: center;
+    position: relative;
+    background: #fff;
+    @include breakpoint(1366px){
+      padding: 50px 25px;
+    }
+  
+  }
+  
+  .p-number {
+    position: absolute;
+    top: 40px;
+    left: 36px;
+    font-weight: 500;
+    font-size: 31.63px !important;
+    color: #445aff;
+    @include breakpoint(1440){
+      font-size: 23.72px !important;
+    }
+    @include breakpoint(1366){
+      font-size: 22.5px !important;
+    }
+  }
+  
+  .process-step img {
+  
+    margin: 40px 0;
+    @include breakpoint (1440){
+      margin: 30px 0;
+    }
+  }
+  
+  .process-step .p-name {
+    font-size: 28px !important;
+    @include breakpoint(1440){
+      font-size: 21px !important;
+    }
+    @include breakpoint(1366){
+      font-size: 19.93px !important;
+    }
+  
+    @include breakpoint(mobile) {
+      font-size: 18px !important;
+    }
+  
+    color: #2f1896;
+    font-weight: 500;
+  }
+  
+
+  
+  
+  .process-step .p-description {
+    font-size: 18px;
+    color: #000;
+    @include breakpoint(1366px){
+      font-size: 14px;
+    }
+  }
+  
+  /**********************Turnkey-page-designe-end******************/

@@ -1,0 +1,369 @@
+// Fully automated start
+.fullySemi-content-wrap {
+  padding: var(--dynamicPadding) 0;
+  @include breakpoint(mobile){
+    padding-bottom: 15px;
+    margin-bottom: 50px;
+  }
+}
+
+.fullySemi-content-wrap:nth-child(1) {
+  padding-top: 0;
+}
+
+.fullySemi-content-wrap:nth-child(even) {
+  background: #f3f4ff;
+  @include breakpoint(mobile){
+    margin-bottom: 65px;
+  }
+
+}
+.fullySemi-content-wrap:last-child {
+margin-bottom: 0;
+}
+
+.fullySemi-content-wrap:nth-child(even) .solutions-fully-semi {
+  float: right;
+
+  @include breakpoint(ipad) {
+    float: none;
+  }
+}
+
+.fullySemi-content-wrap::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.solutions-fully-semi {
+  width: calc(780px + (1180 - 725) * ((100vw - 1024px) / (1920 - 1024)));
+
+  @include breakpoint(ipad) {
+    width: 100% !important;
+  }
+}
+
+.solutions-fully-semi>img {
+  width: 100%;
+}
+
+.number-content {
+  display: flex;
+  margin-top: 40px;
+
+  @include breakpoint(ipad) {
+    display: block;
+  }
+}
+
+.number-content .sol-number {
+
+  padding-right: calc(15px + (60 - 15) * ((100vw - 320px) / (1920 - 320)));
+}
+
+.sol-headings {
+  font-size: 50px;
+
+  @include breakpoint(large) {
+    font-size: 37.5px;
+  }
+  @include breakpoint(1366) {
+    font-size: 35.58px;
+  }
+
+  @include breakpoint(ipad) {
+    font-size: 25px;
+  }
+
+  color: #2f1896;
+
+  @include breakpoint(ipad) {
+    margin-top: 10px;
+  }
+}
+
+
+.sol-subHeading-wrap>li {
+  font-size:39.68px;
+  @include breakpoint(1440) {
+    font-size:29.77px;
+  }
+  @include breakpoint(1366) {
+    font-size:28.23px;
+  }
+  @include breakpoint(1024) {
+    font-size:21.17px;
+  }
+
+  @include breakpoint(mobile) {
+    font-size:20px;
+  }
+  color: #2f1896;
+  margin: 60px 0;
+  background: url(../images/subHeading-dot.png) no-repeat;
+  background-position: left 19px;
+  background-size: 24px;
+  @include breakpoint(1366) {
+    background-size: 18px;
+  }
+  @include breakpoint(1024) {
+    background-size: 10px;
+  }
+
+
+  @include breakpoint(large) {
+    background-position: left 13px;
+  }
+
+  padding-left: calc(25px + (55 - 25) * ((100vw - 320px) / (1920 - 320)));
+
+  @include breakpoint(ipad) {
+    margin: 40px 0;
+    background-size: 15px;
+    background-position: left 13px;
+  }
+
+  @include breakpoint(mobile) {
+    background-position: left 11px;
+    background-size: 12px;
+    margin: 20px 0;
+  }
+}
+
+.sol-subHeading-wrap li .sol-circle-wrapper {
+  margin-top: 60px;
+
+  @include breakpoint(ipad) {
+    margin-top: 40px;
+  }
+
+  @include breakpoint(mobile) {
+    margin-left: -20px;
+    margin-top: 20px;
+  }
+}
+
+.circle-content {
+  background: #445aff;
+}
+
+.reg-svgCircle {
+  left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.circle-content {
+  font-size: calc(12px + (16 - 12) * ((100vw - 320px) / (1920 - 320)));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sol-circle-wrapper li,
+.small-Circle {
+  font-size: 15px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include breakpoint(1440){
+    font-size: 14px;
+  }
+  @include breakpoint(1366){
+    font-size: 13px;
+  }
+  @include breakpoint(1024){
+    font-size: 12px;
+  }
+}
+
+.sol-circle-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  @include breakpoint(mobile) {
+    justify-content: space-evenly;
+  }
+}
+
+.smallCircle-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.sol-circle-wrapper li,
+.small-Circle,
+.bigCircle .svg-circleNew .circle-content,.boxSection .circle-content{
+  position: relative;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px #445aff;
+  border-radius: 50%;
+  background: #445aff;
+  color: #fff;
+
+}
+
+.sol-circle-wrapper li::after,
+.small-Circle:after {
+  content: "";
+  background: url(../images/circal1.png) no-repeat;
+  width: var(--svgCircle-width);
+  height: var(--svgCircle-width);
+  position: absolute;
+  background-size: 100% 100%;
+  animation: tabCircle 90s linear 2s infinite;
+}
+
+.sol-circle-wrapper li::before,
+.small-Circle::before {
+  content: "";
+  background: url(../images/circal2.png) no-repeat;
+  width: var(--svgCircle-width);
+  height: var(--svgCircle-width);
+  position: absolute;
+  background-size: 100% 100%;
+  animation: tabCircleriverse 85s linear 2s infinite;
+}
+
+.bigCircle .svg-circleNew .circle-content::after,.boxSection .circle-content::after{
+  content: "";
+  background: url(../images/circal1.png) no-repeat;
+  width: var(--svgCircle-dia);
+  height: var(--svgCircle-dia);
+  position: absolute;
+  background-size: 100% 100%;
+  animation: tabCircle 90s linear 2s infinite;
+}
+
+.bigCircle .svg-circleNew .circle-content::before,.boxSection .circle-content::before{
+  content: "";
+  background: url(../images/circal2.png) no-repeat;
+  width: var(--svgCircle-dia);
+  height: var(--svgCircle-dia);
+  position: absolute;
+  background-size: 100% 100%;
+  animation: tabCircleriverse 85s linear 2s infinite;
+}
+
+.svg-circleNew {
+  text-align: center;
+}
+
+.hasNoHeading>li {
+  background: none !important;
+}
+
+@media screen and (min-device-width: 379px) and (max-device-width: 767px) {
+  .sol-circle-wrapper {
+    padding: 0 30px;
+  }
+}
+
+.heading-wrap,
+.sol-subHeading-wrap {
+  position: relative;
+  padding-left: calc(86px + (150 - 86) * ((100vw - 1024px) / (1920 - 1024)));
+  padding-top: 10px;
+
+  @include breakpoint(ipad) {
+    padding-left: 0;
+  }
+}
+
+.heading-wrap::before {
+  position: absolute;
+  left: 0;
+  font-size: calc(30px + (90 - 30) * ((100vw - 320px) / (1920 - 320)));
+  line-height: calc(30px + (90 - 30) * ((100vw - 320px) / (1920 - 320)));
+  font-weight: 300;
+  color: #445aff;
+
+  @include breakpoint(ipad) {
+    position: relative;
+  }
+}
+
+
+.head-01:before {
+  content: "01";
+}
+
+.head-02:before {
+  content: "02";
+}
+
+.head-03:before {
+  content: "03";
+}
+
+.head-04:before {
+  content: "04";
+}
+
+.head-05:before {
+  content: "05";
+}
+
+.head-06:before {
+  content: "06";
+}
+
+.head-07:before {
+  content: "07";
+}
+
+.head-08:before {
+  content: "08";
+}
+
+.head-09:before {
+  content: "09";
+}
+
+// Fully automated end 
+
+
+
+// Semi automated page start
+.semi-automated-wrapper .heading-wrap {
+  display: flex;
+
+  @include breakpoint(ipad) {
+    display: block;
+  }
+}
+
+.semi-automated-wrapper .sol-headings {
+  flex: 1 1 0px;
+}
+
+.semi-automated-wrapper .para-small {
+  padding-top: 15px;
+  flex: 1 1 0px;
+  margin: 0;
+}
+
+.semi-automated-wrapper .sol-subHeading-wrap {
+  padding-left: 0;
+  padding-top: calc(30px + (80 - 30) * ((100vw - 320px) / (1920 - 320)));
+}
+
+.semi-automated-wrapper .fullySemi-content-wrap:nth-child(even) {
+  background: #fff;
+}
+
+.fullySemi-content-wrap:last-child{
+  padding-bottom:100px;
+  @include breakpoint(large) {
+    padding-bottom:70px;
+  }
+}
+// Semi automated page end
+
+
+// .gutenberg__content .wp-embed-responsive .sol-circle-wrapper li{
+//   font-size: 12px;
+//   padding: 15px;
+// }

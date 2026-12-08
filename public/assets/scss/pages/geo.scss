@@ -1,0 +1,130 @@
+// GEO Presence start
+
+.map-container {
+    margin-bottom: 120px;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .map-container .point {
+    cursor: pointer;
+    position: absolute;
+  
+  
+  }
+  
+
+  
+  .map-container .f-india {
+    top: 42%;
+    left: 65%;
+  
+  }
+  
+  .f-Republic-of-China {
+    top: 40%;
+    right: 16%;
+  }
+  
+  .f-Malaysia {
+    top: 51%;
+    right: 17%;
+  }
+  
+  .f-Singapore {
+    top: 53%;
+    right: 21%;
+  }
+  
+  .f-georgia {
+    top: 28%;
+    right: 76%;
+  }
+  
+  .f-norway {
+    top: 5%;
+    right: 45%;
+  }
+  
+  .f-uk {
+    top: 16%;
+    right: 51.5%;
+  }
+  
+  .f-Germany {
+    top: 16%;
+    right: 51.5%;
+  }
+  
+  .f-Germany {
+    top: 20%;
+    right: 47.3%;
+  }
+  
+  .f-Texas {
+    top: 33%;
+    left: 14%;
+  }
+  
+  .tippy-box[data-theme~='blue'] {
+    background-color: #1a047c;
+    color: yellow;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0 8px;
+  
+    @include breakpoint(mobile) {
+      font-size: 16px;
+    }
+  }
+  
+  .tippy-box[data-theme~='tomato'][data-placement^='right']>.tippy-arrow::before {
+    border-right-color: #1a047c;
+  }
+  
+  // GEO Presence end
+
+  @media only screen and (max-width: 1500px) {
+    .map-container .point img {
+      width: 45px;
+    }
+    .f-georgia img{
+      width: 55px !important;
+    }
+
+  }
+  
+  @media only screen and (max-width: 1079px) {
+    .map-container .point img {
+      width: 32px;
+    }
+    .f-georgia img{
+      width: 40px !important;
+    }
+  }
+  
+  @media only screen and (max-width: 1023px) {
+    .map-container .point img {
+      width: 25px;
+    }
+  }
+  
+  @media only screen and (max-width: 767px) {
+    .map-container .point img {
+      width: 20px;
+    }
+    .f-georgia img{
+      width: 30px !important;
+    }
+  }
+  @media only screen and (max-width: 540px) {
+
+    .f-georgia img{
+      width: 25px !important;
+    }
+     
+  .f-georgia {
+    top: 23%;
+    right: 73%;
+  }
+  }

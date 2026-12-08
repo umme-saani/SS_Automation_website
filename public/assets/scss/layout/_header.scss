@@ -1,0 +1,218 @@
+.gate {
+    width: 48%;
+    display: inline-block;
+	@include breakpoint(mobile) {
+		width: 22%;
+	  }
+	@include breakpoint(mobile-s) {
+		width: 27%;
+	  }
+	& a.btan {
+					text-align: center;
+					background-color: #2f1896;
+					padding: 15px;
+					border-radius: 90px;
+					width: 70px;
+					margin-left: auto;
+					color: #fff;
+					line-height: 1.5;
+					height: 70px;
+					padding-top: 10px;
+					font-size: 11px;
+					display: flex;
+					align-items: center;
+					font-weight: 600;
+					@include breakpoint(large) {
+						padding: 10px;
+						width: 50px;
+						height: 50px;
+						font-size: 8px;
+					  }
+					  @include breakpoint(mobile) {
+						
+						width: 40px;
+						height: 40px;
+						font-size: 7px;
+                        line-height: 1;
+					  }
+			}
+	}
+ 
+ 
+header {
+	position: absolute;
+	z-index: 9;
+	width: 100%;
+	padding: 20px 50px;
+	@include breakpoint(large) {
+		padding: 20px 40px;
+	  }
+	  @include breakpoint(mobile) {
+		padding: 15px 20px;
+	  }
+}
+.manheader {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	@include breakpoint(large) {
+		//margin-left: 45px;
+       width: 100%;
+	  }
+	  @include breakpoint(normal) {
+		margin-left: 0;
+	  }
+}
+ 
+.hamburger-menu-button {
+width: 75px;
+height: 49px;
+padding: 0;
+position: absolute;
+z-index: 100;
+border: none;
+box-sizing: content-box;
+color: transparent;
+white-space: nowrap;
+cursor: pointer;
+outline: 0;
+background-color: transparent;
+top: 50%;
+}
+.hamburger-menu-button-open {
+top: 0;
+left: 0;
+margin-left: 0;
+font-size: 27px;
+position: relative;
+margin-top: 0;
+}
+.hamburger-menu-button { 
+color: #333; 
+text-align: left;
+}
+
+span.menuText {
+display: block;
+font-size: 14px;
+font-family: 'Montserrat', sans-serif;
+letter-spacing: 0.07em;
+text-transform: uppercase;
+color:#fff;
+font-weight: 600;
+@include breakpoint(large) { 
+	font-size: 8px;
+  }
+  @include breakpoint(ipad){
+	  color:#000;
+  }
+  @include breakpoint(mobile) { 
+	font-size: 8px;
+  }
+}
+.hamburger-menu-button-open {
+top: 0;
+left: 0;
+margin-left: 0;
+font-size: 27px;
+position: relative;
+margin-top: 10px;
+display: block;
+}
+button.hamburger-menu {
+position: absolute;
+top: 450px;
+left: 55px;
+cursor: pointer;
+border: none;
+background:#2f1896;
+
+padding: 21px 15px;
+border-radius: 50%;
+
+@include breakpoint(large){
+	padding: 19px 15px;
+}
+
+@include breakpoint(ipad){
+	background:transparent;
+padding:0;
+border-radius:0;
+border: none;
+}
+text-align: left;
+z-index: 9;
+@include breakpoint(large) { 
+	top: 335px;
+  }
+
+  @include breakpoint(ipad) { 
+	left: 40px;
+  }
+  @include breakpoint(mobile) { 
+	top: 25px;
+	left: 20px;
+  }
+
+}
+span.hamburger-menu-span {
+display: block;
+height: 2px;
+background: #fff;
+width: 46px;
+margin-top: 5px;
+@include breakpoint(large) { 
+	width: 31px;
+	margin-top: 3;
+  }
+  @include breakpoint(ipad) { 
+	background: #000;
+  }
+  @include breakpoint(mobile) { 
+	width: 30px;
+    height: 1px;
+    margin-top: 4px;
+  }
+}
+span.hamburger-menu-span2 {
+width: 35px;    
+background: #fff;
+height: 2px;
+margin-top: 9px;
+display: block;
+@include breakpoint(large) { 
+	width: 20px;
+	margin-top: 5px;
+  }
+  @include breakpoint(ipad) { 
+	background: #000;
+  }
+  @include breakpoint(mobile) { 
+    height: 1px;
+    width: 20px;
+    margin-top: 7px;
+  }
+}
+.logo {
+	@include breakpoint(large) {
+      width: 300px;
+	}
+	@include breakpoint(mobile) {
+		margin-left: auto;
+		width: 200px;
+	  }
+	@include breakpoint(mobile-s) {
+		width: 150px;
+		margin-left: auto;
+	  }
+}
+
+
+body.bloge header button.hamburger-menu {
+	@include breakpoint(normal) {
+		top: 200px;
+	  }
+	  @include breakpoint(mobile) {
+		top: 25px;
+	  }
+}

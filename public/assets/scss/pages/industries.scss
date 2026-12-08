@@ -1,0 +1,215 @@
+
+
+
+.pb-0 {
+    padding-bottom: 0;
+  }
+  
+  
+  // Industries page start
+  .industries-page{
+  padding-bottom: 100px;
+  @include breakpoint(large){
+    padding-bottom: 70px;
+  }
+  .bigCircle{
+    justify-content:center;
+    
+    gap:100px;
+    @include breakpoint(large){
+      gap:65px;
+    }
+    @include breakpoint(ipad){
+      justify-content: space-evenly;
+    }
+  }
+  }
+  .industries-page .svg-circleNew{
+   
+    @include breakpoint(ipad){
+      margin-bottom: 0;
+    }
+
+    .circle-content{
+      padding: 15px;
+    }
+  
+  }
+  
+  .industriesPopup {
+    display: block;
+    h3{
+      color: #1a047c;
+      padding: 0 0 40px 0;
+      text-align: center;
+      @include breakpoint(large){
+        padding: 20px 0;
+      }
+    }
+
+    .whiteBar{
+      display: none;
+      @include breakpoint(ipad){
+        display: block;
+      }
+    }
+  }
+  
+  .industries-list{
+    display: flex;
+    padding-left: 15px;
+    
+    @include breakpoint(large){
+      padding-left: 0;
+    }
+    @include breakpoint(ipad){
+      display: block;
+      overflow-y: hidden;
+    
+    
+    }
+    @include breakpoint(mobile){
+      padding-left: 0;
+      overflow-y: scroll;
+      height: 320px;
+    }
+  
+    ul{
+      margin-right: 40px;
+  
+      li{
+        font-size: 16px;
+        color: #000;
+        position: relative;
+        padding-left: 30px;
+   
+        margin-bottom: 10px;
+        @include breakpoint(large){
+          font-size: 16px;
+        
+        }
+        @include breakpoint(1366){
+          font-size: 14px;
+          margin-bottom: 4px;
+        }
+        &::before{
+          content: '.';
+          font-size: 80px;
+          position: absolute;
+          left: 0;
+          top:-8px;
+          line-height: 0;
+          color: #445aff;
+          @include breakpoint(large){
+            font-size: 70px;
+          }
+        }
+      }
+    }
+  }
+  
+  .p0{
+    padding: 0;
+  }
+  .industry-wrapper{
+    padding-bottom: 100px;
+    height: 90vh;
+    width: 100%;
+    max-width: 1400px;
+    @include breakpoint(mobile){
+      height: auto;
+    }
+  
+  }
+  .industry-prev {
+    top: auto !important;
+    bottom: 8%;
+    width: 100px !important;
+    cursor: pointer;
+    @include breakpoint(large){
+    
+    }
+    left: 44% !important;
+    @include breakpoint(ipad){
+      left: 20% !important;
+      width: 95px !important;
+      bottom: 3% !important;
+    }
+    background: #445aff;
+    color: #1a047c !important;
+    display: inline-block;
+    opacity: 1 !important;
+    visibility: visible !important;
+    height: 50px !important;
+    font-weight: 600;
+
+    &::before{
+      content: '';
+      background: url(../images/industry-prev.png);
+      position: absolute;
+      left: -33px;
+      top: 61%;
+      width: 41px;
+      height: 15px;
+      @include breakpoint(ipad){
+        left: 0;
+      }
+    }
+  }
+  
+  
+  .industry-next {
+    top: auto !important;
+    bottom: 8%;
+    width: 100px !important;
+    cursor: pointer;
+    @include breakpoint(large){
+    
+    }
+    right: 44% !important;
+    @include breakpoint(ipad){
+      right: 20% !important;
+    bottom: 3% !important;
+      width: 95px !important;
+    }
+    background: #445aff;
+    color: #1a047c !important;
+    display: inline-block;
+    opacity: 1 !important;
+    visibility: visible !important;
+    height: 50px !important;
+    font-weight: 600;
+
+    &::before{
+      content: '';
+      background: url(../images/industry-next.png);
+      position: absolute;
+      right: -22px;
+      top: 61%;
+      width: 41px;
+      height: 15px;
+      @include breakpoint(ipad){
+        right: 0;
+      }
+    }
+  }
+  
+  .fancybox-bg {
+    background: rgba(#1a047c,0.80);
+  }
+
+  .industry-next .fancyButtonX, .industry-prev .fancyButtonX{
+    @include breakpoint(ipad){
+      display: none !important;
+    }
+  }
+
+
+  .industry-next:active,.industry-prev:active{
+    box-shadow: none;
+  }
+
+
+
+  // Indusries page end
+  
